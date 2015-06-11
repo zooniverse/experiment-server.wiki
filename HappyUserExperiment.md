@@ -20,4 +20,4 @@ Analytics events are logged in Geordi. This is analysed by either by the MICO Re
 
 ## Status
 
-This is mostly coded, analytics is live, split framework is written. The only missing piece is user profile generation and experimental data storage.
+.. Alex to add results and latest here ...
