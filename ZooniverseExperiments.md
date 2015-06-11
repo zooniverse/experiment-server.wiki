@@ -1,5 +1,3 @@
-# Zooniverse Experiments
-
 ## Intro
 We have a number of different efforts going on to perform experiments in Zooniverse projects/applications. This wiki is an attempt to unify those endeavours in one place, and ideally to come up with a common infrastructure to meet the different needs.
  
