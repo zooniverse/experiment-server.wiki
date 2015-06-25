@@ -19,7 +19,7 @@ Within the Zooniverse:
 * Alex Bowyer: Scientist/Zooniverse Developer based in UK (Oxford/working remote). Assigned to MICO grant.
 * Julie Feldt: Zooniverse Scientist in Chicago, assigned to Sloan grant
 * Grant Miller: Zooniverse Community Manager, based in Oxford. Also assigned to SOCIAM project 
-* Veronica ???: (someone add details here)
+* Veronica Maidel: Data Scientist in Chicago, assigned to SoCS grant. 
 
 Externally:
 * MICO consortium: A consortium of academics and researchers in Germany, Sweden, UK and elsewhere in Europe. MICO stands for Media In COntext. The project website is [[here | http://www.mico-project.eu/]]. The grant is looking at ways of extracting contextual and meaningful information from different media types - text, images, video, metadata etc. Zooniverse is one of their "use case partners" which means we provide the real world setting & data for the testing and integration of their software platform.
